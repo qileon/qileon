@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sirac Suzer</h1>
 
 <p align="center">
-  <strong>Software Engineering Student · ERP & Enterprise Software · Applied AI</strong>
+  <strong>Software  Engineering Student · ERP & Enterprise Software · Applied AI</strong>
 </p>
 
 <p align="center">
