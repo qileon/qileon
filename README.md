@@ -1,11 +1,7 @@
 <h1 align="center">Hi, I'm Sirac Suzer</h1>
 
 <p align="center">
-  <strong>Software Engineering Student · ERP & Enterprise Software · Applied AI</strong>
-</p>
-
-<p align="center">
-  Interested in building practical solutions for <strong>ERP systems, enterprise applications, and AI-powered software.</strong>
+  <strong>Software Engineering Student · Applied AI · LLM Applications</strong>
 </p>
 
 <p align="center">
@@ -22,15 +18,13 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-  I'm a Software Engineering student interested in
-  <strong>ERP systems, enterprise software, and applied AI.</strong>
+  I'm a Software Engineering student focused on <strong>applied AI</strong>,
+  and I plan to pursue an <strong>MSc in Artificial Intelligence</strong>.
   <br/><br/>
-  During my internship, I worked with <strong>Microsoft Dynamics 365 Finance & Operations</strong>,
-  developing an order management module with X++ and exploring enterprise application development.
+  I built a local AI project using <strong>LLMs, RAG, text-to-pandas, MCP, and Ollama</strong>.
   <br/><br/>
-  I also worked on a local AI project involving <strong>LLMs, RAG, text-to-pandas, MCP, and Ollama</strong>.
-  <br/><br/>
-  Currently exploring how <strong>AI can be applied to enterprise software and ERP systems.</strong>
+  Earlier, during my internship, I worked with <strong>Microsoft Dynamics 365 Finance & Operations</strong>
+  and developed an order management module with X++, which gave me a first look at enterprise software.
 </p>
 
 ---
@@ -48,27 +42,19 @@
 </p>
 
 <p align="center">
-  <strong>Dynamics 365 F&O · X++ · LLMs · RAG · MCP · Ollama</strong>
+  <strong>LLMs · RAG · MCP · Ollama · Text-to-Pandas</strong>
 </p>
 
 ---
 
-<h2 align="center">What I'm Interested In</h2>
+<h2 align="center">Focus</h2>
 
 <p align="center">
-  🏢 ERP & Enterprise Software
-  &nbsp; · &nbsp;
   🤖 AI & LLM Applications
   &nbsp; · &nbsp;
+  🔎 Retrieval-Augmented Generation
+  &nbsp; · &nbsp;
   💻 Software Development
-</p>
-
----
-
-<h2 align="center">Currently Exploring</h2>
-
-<p align="center">
-  ERP Architecture · AI for ERP · Enterprise Application Development · SAP Ecosystem
 </p>
 
 ---
@@ -77,6 +63,6 @@
 
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api?username=qileon&show_icons=true&include_all_commits=true&rank_icon=github" />
+    <img src="https://github-stats-extended.vercel.app/api?username=qileon&show_icons=true&include_all_commits=true&rank_icon=github&theme=dark" />
   </a>
 </p>
