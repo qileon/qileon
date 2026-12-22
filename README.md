@@ -1,31 +1,8 @@
-<h1 align="center">Hi, I'm Sirac Suzer</h1>
+# Hi, I'm Siraç Süzer
 
-<p align="center">
-  <strong>Software Engineering Student · Applied AI · LLM Applications</strong>
-</p>
+I'm a software engineering student, mostly working on AI that runs on your own computer. I train small models, build [local assistants with RAG and MCP](https://github.com/qileon/local-ai-rag-mcp-assistant), and make the apps around them. Next, I want to do a master's in artificial intelligence.
 
-<p align="center">
-  <a href="https://linkedin.com/in/siracsuzer">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40"/>
-  </a>
-  <a href="https://medium.com/@siracsuz">
-    <img src="https://cdn.simpleicons.org/medium/6e7781" height="30" width="40"/>
-  </a>
-</p>
-
----
-
-<h2 align="center">About Me</h2>
-
-<p align="center">
-  I'm a Software Engineering student focused on <strong>applied AI</strong>,
-  and I plan to pursue an <strong>MSc in Artificial Intelligence</strong>.
-  <br/><br/>
-  I built a local AI project using <strong>LLMs, RAG, text-to-pandas, MCP, and Ollama</strong>.
-  <br/><br/>
-  Earlier, during my internship, I worked with <strong>Microsoft Dynamics 365 Finance & Operations</strong>
-  and developed an order management module with X++, which gave me a first look at enterprise software.
-</p>
+[LinkedIn](https://linkedin.com/in/siracsuzer) &nbsp;·&nbsp; [Medium](https://medium.com/@siracsuz)
 
 ---
 
