@@ -4,6 +4,33 @@ I'm a software engineering student, mostly working on AI that runs on your own c
 
 [LinkedIn](https://linkedin.com/in/siracsuzer) &nbsp;·&nbsp; [Medium](https://medium.com/@siracsuz)
 
+### What my projects taught me
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>A small model can be enough</b><br/>
+      My handwriting reader has 1.2 million parameters. On Turkish handwriting it reads more words right than a model 2,500 times its size.
+    </td>
+    <td width="50%" valign="top">
+      <b>Data helped more than a better network</b><br/>
+      I tried several changes to the network and they barely helped. Pages from more people took my handwriting reader from 12% of the words to 53%.
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Check the simple answer first</b><br/>
+      My F1 forecast picks the winner in 54% of races. So does "whoever starts first wins". Where it really helps is the podium and the points.
+    </td>
+    <td width="50%" valign="top">
+      <b>Don't let the LLM do the maths</b><br/>
+      In <a href="https://github.com/qileon/event-aware-forecast">Event-Aware Forecast</a>, a language model says how an event could change things. Normal code checks its answer, and Prophet makes the forecast.
+    </td>
+  </tr>
+</table>
+
 ---
 
 <h2 align="center">Tech Stack</h2>
@@ -20,18 +47,6 @@ I'm a software engineering student, mostly working on AI that runs on your own c
 
 <p align="center">
   <strong>LLMs · RAG · MCP · Ollama · Text-to-Pandas</strong>
-</p>
-
----
-
-<h2 align="center">Focus</h2>
-
-<p align="center">
-  🤖 AI & LLM Applications
-  &nbsp; · &nbsp;
-  🔎 Retrieval-Augmented Generation
-  &nbsp; · &nbsp;
-  💻 Software Development
 </p>
 
 ---
