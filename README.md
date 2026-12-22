@@ -42,7 +42,10 @@ I'm a software engineering student, mostly working on AI that runs on your own c
 <p>
   <a href="https://www.python.org/downloads/" title="Python"><img src="https://cdn.simpleicons.org/python/6e7781" height="28" alt="Python"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://pytorch.org/get-started/locally/" title="PyTorch"><img src="https://cdn.simpleicons.org/pytorch/6e7781" height="28" alt="PyTorch"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://scikit-learn.org/stable/install.html" title="scikit-learn"><img src="https://cdn.simpleicons.org/scikitlearn/6e7781" height="28" alt="scikit-learn"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://pandas.pydata.org/getting_started.html" title="pandas"><img src="https://cdn.simpleicons.org/pandas/6e7781" height="28" alt="pandas"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://ollama.com/download" title="Ollama"><img src="https://cdn.simpleicons.org/ollama/6e7781" height="28" alt="Ollama"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://docs.streamlit.io/get-started/installation" title="Streamlit"><img src="https://cdn.simpleicons.org/streamlit/6e7781" height="28" alt="Streamlit"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.typescriptlang.org/download/" title="TypeScript"><img src="https://cdn.simpleicons.org/typescript/6e7781" height="28" alt="TypeScript"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://react.dev/learn/installation" title="React"><img src="https://cdn.simpleicons.org/react/6e7781" height="28" alt="React"/></a>&nbsp;&nbsp;&nbsp;
   <a href="https://nodejs.org/en/download" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs/6e7781" height="28" alt="Node.js"/></a>&nbsp;&nbsp;&nbsp;
