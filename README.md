@@ -6,30 +6,12 @@ I'm a software engineering student, mostly working on AI that runs on your own c
 
 ### What my projects taught me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>A small model can be enough</b><br/>
-      My handwriting reader has 1.2 million parameters. On Turkish handwriting it reads more words right than a model 2,500 times its size.
-    </td>
-    <td width="50%" valign="top">
-      <b>Data helped more than a better network</b><br/>
-      I tried several changes to the network and they barely helped. Pages from more people took my handwriting reader from 12% of the words to 53%.
-    </td>
-  </tr>
-</table>
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Check the simple answer first</b><br/>
-      My F1 forecast picks the winner in 54% of races. So does "whoever starts first wins". Where it really helps is the podium and the points.
-    </td>
-    <td width="50%" valign="top">
-      <b>Don't let the LLM do the maths</b><br/>
-      In <a href="https://github.com/qileon/event-aware-forecast">Event-Aware Forecast</a>, a language model says how an event could change things. Normal code checks its answer, and Prophet makes the forecast.
-    </td>
-  </tr>
-</table>
+<p>
+<a href="https://github.com/qileon/TurkishOCR"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qileon/qileon/main/assets/small-model-dark.svg"><img src="https://raw.githubusercontent.com/qileon/qileon/main/assets/small-model-light.svg" width="408" alt="A small model can be enough. My handwriting reader (1.2 million parameters) gets 53% of Turkish words right. Qwen2.5-VL, 2,500 times its size, gets 35%."></picture></a>
+<a href="https://github.com/qileon/TurkishOCR"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qileon/qileon/main/assets/more-data-dark.svg"><img src="https://raw.githubusercontent.com/qileon/qileon/main/assets/more-data-light.svg" width="408" alt="Data helped more than a better network. Changes to the network barely helped. With 8,772 handwritten lines, words read right went from 12% to 53%."></picture></a>
+<a href="https://github.com/qileon/f1-race-predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qileon/qileon/main/assets/simple-answer-dark.svg"><img src="https://raw.githubusercontent.com/qileon/qileon/main/assets/simple-answer-light.svg" width="408" alt="Check the simple answer first. My F1 model and the rule that whoever starts first wins both pick the winner in 54% of races. My model really helps with the podium and the points."></picture></a>
+<a href="https://github.com/qileon/event-aware-forecast"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qileon/qileon/main/assets/llm-maths-dark.svg"><img src="https://raw.githubusercontent.com/qileon/qileon/main/assets/llm-maths-light.svg" width="408" alt="Don't let the LLM do the maths. In Event-Aware Forecast, Prophet makes the forecast, the LLM reads the event and code checks the answer."></picture></a>
+</p>
 
 ### Writing
 
