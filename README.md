@@ -37,30 +37,16 @@ I'm a software engineering student, mostly working on AI that runs on your own c
 - [Reliable and Sustainable Supply Chains](https://medium.com/@siracsuz/reliable-and-sustainable-supply-chains-adaptive-vs-augmented-%CE%B5-constraint-methods-4414d3377aab), a short review of recent studies
 - Internship Journey: [sales orders](https://medium.com/@siracsuz/internship-journey-part-1-d365-sales-order-management-43d62a843157), [stock management](https://medium.com/@siracsuz/internship-journey-part-2-d365-inventory-stock-management-d2da10a06b2e) and a [local AI assistant](https://medium.com/@siracsuz/internship-journey-part-3-local-ai-assistant-with-ollama-rag-pandas-gradio-and-mcp-755512729c1f)
 
----
+### Tools
 
-<h2 align="center">Tech Stack</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40"/>
-</p>
-
-<p align="center">
-  <strong>LLMs · RAG · MCP · Ollama · Text-to-Pandas</strong>
-</p>
-
----
-
-<h2 align="center">GitHub Stats</h2>
-
-<p align="center">
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api?username=qileon&show_icons=true&include_all_commits=true&rank_icon=github&theme=dark" />
-  </a>
+<p>
+  <img src="https://cdn.simpleicons.org/python/6e7781" height="28" alt="Python" title="Python"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pytorch/6e7781" height="28" alt="PyTorch" title="PyTorch"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ollama/6e7781" height="28" alt="Ollama" title="Ollama"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/6e7781" height="28" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/6e7781" height="28" alt="React" title="React"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/6e7781" height="28" alt="Node.js" title="Node.js"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/electron/6e7781" height="28" alt="Electron" title="Electron"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/6e7781" height="28" alt="C++" title="C++"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/6e7781" height="28" alt="MySQL" title="MySQL"/>
 </p>
