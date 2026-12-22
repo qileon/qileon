@@ -31,6 +31,12 @@ I'm a software engineering student, mostly working on AI that runs on your own c
   </tr>
 </table>
 
+### Writing
+
+- [What Reading 50+ Research Papers Taught Me](https://medium.com/@siracsuz/what-reading-50-research-papers-taught-me-bb67b1947e10)
+- [Reliable and Sustainable Supply Chains](https://medium.com/@siracsuz/reliable-and-sustainable-supply-chains-adaptive-vs-augmented-%CE%B5-constraint-methods-4414d3377aab), a short review of recent studies
+- Internship Journey: [sales orders](https://medium.com/@siracsuz/internship-journey-part-1-d365-sales-order-management-43d62a843157), [stock management](https://medium.com/@siracsuz/internship-journey-part-2-d365-inventory-stock-management-d2da10a06b2e) and a [local AI assistant](https://medium.com/@siracsuz/internship-journey-part-3-local-ai-assistant-with-ollama-rag-pandas-gradio-and-mcp-755512729c1f)
+
 ---
 
 <h2 align="center">Tech Stack</h2>
