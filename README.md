@@ -40,13 +40,13 @@ I'm a software engineering student, mostly working on AI that runs on your own c
 ### Tools
 
 <p>
-  <img src="https://cdn.simpleicons.org/python/6e7781" height="28" alt="Python" title="Python"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/pytorch/6e7781" height="28" alt="PyTorch" title="PyTorch"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/ollama/6e7781" height="28" alt="Ollama" title="Ollama"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/typescript/6e7781" height="28" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/react/6e7781" height="28" alt="React" title="React"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nodedotjs/6e7781" height="28" alt="Node.js" title="Node.js"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/electron/6e7781" height="28" alt="Electron" title="Electron"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/6e7781" height="28" alt="C++" title="C++"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/6e7781" height="28" alt="MySQL" title="MySQL"/>
+  <a href="https://www.python.org/downloads/" title="Python"><img src="https://cdn.simpleicons.org/python/6e7781" height="28" alt="Python"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://pytorch.org/get-started/locally/" title="PyTorch"><img src="https://cdn.simpleicons.org/pytorch/6e7781" height="28" alt="PyTorch"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://ollama.com/download" title="Ollama"><img src="https://cdn.simpleicons.org/ollama/6e7781" height="28" alt="Ollama"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/download/" title="TypeScript"><img src="https://cdn.simpleicons.org/typescript/6e7781" height="28" alt="TypeScript"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://react.dev/learn/installation" title="React"><img src="https://cdn.simpleicons.org/react/6e7781" height="28" alt="React"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://nodejs.org/en/download" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs/6e7781" height="28" alt="Node.js"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.electronjs.org/" title="Electron"><img src="https://cdn.simpleicons.org/electron/6e7781" height="28" alt="Electron"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://isocpp.org/get-started" title="C++"><img src="https://cdn.simpleicons.org/cplusplus/6e7781" height="28" alt="C++"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://dev.mysql.com/downloads/" title="MySQL"><img src="https://cdn.simpleicons.org/mysql/6e7781" height="28" alt="MySQL"/></a>
 </p>
